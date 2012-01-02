@@ -1,1 +1,1 @@
-* [Deploying to Github]
+* [[Deploying to GitHub]]
