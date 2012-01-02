@@ -1,1 +1,1 @@
-* [[Deploying to GitHub]]
+* [[Deploying to GitHub Pages]]
