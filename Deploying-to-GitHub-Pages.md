@@ -13,7 +13,7 @@ git clean -fdx
 cd ..
 ```
 
-3. Build your documentation with `lein doc`.
+3. Build your documentation with `lein codox`.
 4. To publish your docs to Github Pages, run the following commands:
 
 ```bash
