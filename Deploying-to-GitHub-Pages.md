@@ -3,6 +3,7 @@ The [Github Pages](http://pages.github.com/) feature is an excellent way to shar
 The following assumes that your [`:output-path`](https://github.com/weavejester/codox#output-files) is the default `target/doc`.
 
 1. Add `target/doc` to your project's `.gitignore` file.
+  - `/target` should be there by default in a `lein` project 
 2. Inside your project directory, run the following commands:
 
 ```bash
