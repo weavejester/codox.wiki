@@ -1,6 +1,6 @@
 The [Github Pages](http://pages.github.com/) feature is an excellent way to share codox documentation with your users. 
 
-The following assumes that your `:output-path` is the default `target/doc`.
+The following assumes that your [`:output-path`](https://github.com/weavejester/codox#output-files) is the default `target/doc`.
 
 1. Add `target/doc` to your project's `.gitignore` file.
 2. Inside your project directory, run the following commands:
