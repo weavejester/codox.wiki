@@ -1,12 +1,14 @@
-The [Github Pages](http://pages.github.com/) feature is an excellent way to share codox documentation with your users. Get started with the following steps:
+The [Github Pages](http://pages.github.com/) feature is an excellent way to share codox documentation with your users. 
 
-1. Add `codox` to your project's `.gitignore` file.
+The following assumes that your `:output-path` is the default `target/doc`.
+
+1. Add `target/doc` to your project's `.gitignore` file.
 2. Inside your project directory, run the following commands:
 
 ```bash
-rm -rf codox && mkdir codox
-git clone git@github.com:<user-name>/<project-name>.git codox
-cd codox
+rm -rf target/doc && mkdir target/doc
+git clone git@github.com:<user-name>/<project-name>.git target/doc
+cd target/doc
 git symbolic-ref HEAD refs/heads/gh-pages
 rm .git/index
 git clean -fdx
@@ -17,7 +19,7 @@ cd ..
 4. To publish your docs to Github Pages, run the following commands:
 
 ```bash
-cd codox
+cd target/doc
 git checkout gh-pages # To be sure you're on the right branch
 git add .
 git commit -am "new documentation push."
