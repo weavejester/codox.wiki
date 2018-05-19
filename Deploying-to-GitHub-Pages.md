@@ -13,7 +13,7 @@ cd target/doc
 git symbolic-ref HEAD refs/heads/gh-pages
 rm .git/index
 git clean -fdx
-cd ..
+cd ../..
 ```
 
 3. Build your documentation with `lein codox`.
@@ -25,7 +25,7 @@ git checkout gh-pages # To be sure you're on the right branch
 git add .
 git commit -am "new documentation push."
 git push -u origin gh-pages
-cd ..
+cd ../..
 ```
 
-That's it! Your documentation should appear within minutes at `http://<user-name>.github.com/<project-name>`.
+That's it! Your documentation should appear within minutes at `http://<user-name>.github.io/<project-name>`.
