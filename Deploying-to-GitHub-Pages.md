@@ -11,7 +11,7 @@ cd codox
 git symbolic-ref HEAD refs/heads/gh-pages
 rm .git/index
 git clean -fdx
-cd ../..
+cd ..
 ```
 
 4. Build your documentation with `lein codox`.
